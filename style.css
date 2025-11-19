@@ -1,0 +1,411 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#container{
+    margin-left: 138px;
+    margin-right: 138
+    px;
+    background-color: rgb(150, 38, 43);
+
+}
+#image1{
+   height: 100px;
+   width: 100px;
+   margin-bottom: 10px;
+}
+#heading1{
+    font-size: 60px;
+    color: white;
+      font-family:  Arial, Helvetica, sans-serif;
+      
+}
+#heading2{
+font-size: 30px;
+font-family:  Arial, Helvetica, sans-serif;
+}
+#paragraph1{
+color: white;
+font-family:  Arial, Helvetica, sans-serif;
+word-spacing: 5px;
+}
+ .section {
+    background-color: #7b2f2f; 
+    height: 999px;            
+    width: 250px;
+    position: relative;
+  }
+  #image2{
+   height: 35px;
+   width: 35px;
+    margin-top: 70px;
+    margin-left: 150px;
+  }
+  #image3{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image4{
+     width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image5{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+  
+#image6{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #image7{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #container1{
+        display: flex;
+        
+     }
+     #paragraph2{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph3{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph4{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph5{
+        text-align: center;
+        margin-left: 140px;font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph6{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+      #image8{
+    margin-top: 70px;
+    margin-left: 150px;
+    height: 35px;
+    width: 35px;
+  }
+  #paragraph7{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph8{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph9{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph10{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph11{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+       #image9{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image10{
+     width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image11{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+  
+#image12{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #image13{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #container2{
+        display: flex;
+     }
+
+  #image14{
+    margin-top: 70px;
+    margin-left: 150px;
+    height: 35px;
+    width: 35px;
+  }
+ #image15{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image16{
+     width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image17{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+  
+#image18{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #image19{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #paragraph12{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph13{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph14{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph15{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph16{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #container3{
+        display: flex;
+     }
+
+#image20{
+    margin-top: 70px;
+    margin-left: 150px;
+    height: 35px;
+    width: 35px;
+  }
+
+  #image21{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image22{
+     width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image23{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+  
+#image24{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #image25{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #paragraph17{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph18{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph19{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph20{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph21{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #container4{
+        display: flex;
+     }
+      #image26{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image27{
+     width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+  }
+  #image28{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+  
+#image29{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+     #image30{
+    width: 100px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 30px;
+     }
+      #paragraph22{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph23{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph24{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph25{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #paragraph26{
+        text-align: center;
+        margin-left: 140px;
+        font-family:  Arial, Helvetica, sans-serif;
+     }
+     #container5{
+        display: flex;
+     }
+
+
+ #container10{
+        background-color: rgb(150, 38, 43);
+        margin-top: 70px;
+        width: 1350px;
+        height: 300px;
+          
+     }
+
+     #paragraph31{
+      display: flex;
+      text-align: center;
+      padding-top: 95px;
+      font-size: 34px;
+      color: white;
+      margin-left: 370px;
+ font-family:  Arial, Helvetica, sans-serif;
+     }
+
+
+#triangle{
+    width: 100px;    
+}
+#up-triangle{
+    height: 0px;
+    width: 0px;
+    background-color: yellow;
+    border-bottom: 40px solid white;
+    border-right:40px solid white;
+    border-top: 40px solid rgb(150, 38, 43);
+    border-left: 40px solid rgb(150, 38, 43);
+    margin-left: 1271px;
+    margin-top: -80px;
+}
+
+#up-triangle1{
+height: 0px;
+    width: 0px;
+    background-color: yellow;
+    border-bottom: 40px solid white;
+    border-right:40px solid white;
+    border-top: 40px solid rgb(150, 38, 43);
+    border-left: 40px solid rgb(150, 38, 43);
+    margin-left: 1271px;
+} 
+
+#maincontainer{
+   margin-left: -15px;
+   margin-right: 0px;
+}
